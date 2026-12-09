@@ -3,7 +3,7 @@
 Entry for make.fun — The One-Sentence Office Joke-Off
 Bounty: https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87
 
-## The joke (one sentence, 110 characters)
+## The joke (one sentence, 107 characters)
 
 > The coffee machine got a performance review and now only makes espresso for people with clear action items.
 
